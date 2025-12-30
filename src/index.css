@@ -1,0 +1,89 @@
+.img-1{
+  width: 176px;
+  height: 99px;
+}
+#dis{
+  width: 210px;
+  height: 400px;
+  padding: 10px 20px;
+  background-color: gray;
+  border-radius: 20px;
+}
+.hu{
+  display: flex;
+  gap: 101px;
+  justify-content: space-around;
+  flex-wrap: wrap;
+}
+#anemi{
+  width: 150px;
+  height: 100px;
+  border-radius: 10px;
+}
+#h1{
+  color: aliceblue;
+  background-color: rgba(165,42,42,0.792);
+  border-radius: 10px 10px 0px 0px;
+}
+#rat{
+  width: 90px;
+  background-color: rgba(226,43,168,0.324);
+  border-radius: 0px 10px 10px 0px;
+}
+.disp {
+  margin-top: 100px;
+  max-width: 320px;
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 1.25rem;
+  box-shadow: 0 10px 25px rgba(47, 21, 82, 0.08);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+.disp:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 18px 35px rgba(0, 0, 0, 0.12);
+}
+
+.disp h1 {
+  font-size: 1.3rem;
+  margin-bottom: 0.75rem;
+  color: #1f2937;
+}
+
+.disp img {
+  border-radius: 12px;
+  object-fit: cover;
+  margin-bottom: 0.75rem;
+}
+
+.disp p {
+  font-size: 0.95rem;
+  color: #4b5563;
+  margin: 0.5rem 0;
+  line-height: 1.5;
+}
+
+.disp ol {
+  margin: 0.5rem 0 0 1.2rem;
+  padding: 0;
+}
+
+.disp ol li {
+  font-size: 0.9rem;
+  color: #374151;
+}
+
+.disp strong {
+  display: inline-block;
+  margin-top: 0.75rem;
+  color: #111827;
+  font-size: 1rem;
+}
+
+.disp p:last-of-type {
+  margin-top: 0.4rem;
+  font-weight: 500;
+  color: #2563eb;
+}
